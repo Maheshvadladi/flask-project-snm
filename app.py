@@ -5,7 +5,7 @@ from otp import genotp
 from cmail import send_mail
 from stoken import endata,dndata
 from mysql.connector import (connection)
-mydb=connection.MySQLConnection(user='root',password='Mahesh@9721',host='localhost',database='snm29db')
+mydb=connection.MySQLConnection(user='flaskuser',password='password',host='localhost',database='flaskdb')
 import flask_excel as excel
 import re
 app = Flask(__name__)
@@ -451,4 +451,4 @@ def logout():
     return redirect(url_for('home'))
 
 if __name__ == '__main__':
-    app.run(debug=True, use_reloader=True)
+    app.run()
