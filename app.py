@@ -5,7 +5,7 @@ from otp import genotp
 from cmail import send_mail
 from stoken import endata,dndata
 from mysql.connector import (connection)
-mydb=connection.MySQLConnection(user='flaskuser',password='password',host='localhost',database='flaskdb')
+mydb=connection.MySQLConnection(user='root',password='Mahesh@9721',host='localhost',database='snm29db')
 import flask_excel as excel
 import re
 app = Flask(__name__)
